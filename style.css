@@ -282,6 +282,11 @@ blockquote::after {
 
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
+.lien-externe::after {
+  content: " ↗ (" attr(data-source) ")";
+  color: gray;
+  font-size: 0.8em;
+}
 
 
 
