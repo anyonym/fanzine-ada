@@ -193,7 +193,7 @@ a:hover { color: var(--rouge); }
 
 /* ─── DÉFI 1 — L'ouverture de l'édito ────────────────────── */
 .chapo::first-letter {
-  color: #C94530;
+  color: var(--rouge);
   font-size: 4em;
   font-weight: bold;
   float: left;
@@ -215,7 +215,26 @@ a:hover { color: var(--rouge); }
 
 
 /* ─── DÉFI 3 — Les étapes numérotées ─────────────────────── */
+.etapes {
+  counter-reset: etape;
+}
 
+.etapes li::before {
+  counter-increment: etape;
+  content: counter(etape, upper-roman);
+  /* maintenir les pastilles alignées à gauche */
+  position: absolute;
+  left: 1px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* style des pastilles */
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: var(--rouge);
+  color: var(--blanc);
+}
 
 
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
