@@ -192,7 +192,18 @@ a:hover { color: var(--rouge); }
 
 
 /* ─── DÉFI 1 — L'ouverture de l'édito ────────────────────── */
+.chapo::first-letter {
+  color: #C94530;
+  font-size: 4em;
+  font-weight: bold;
+  float: left;
+  line-height: 1;
+  margin-right: 5px;
+}
 
+.chapo::first-line {
+  font-variant: small-caps;
+}
 
 
 /* ─── DÉFI 2 — Les puces du sommaire ─────────────────────── */
