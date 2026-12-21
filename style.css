@@ -268,7 +268,17 @@ blockquote::after {
 
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
+.formulaire input::placeholder,
+.formulaire textarea::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
 
+.formulaire label.requis::after {
+  content: " *";
+  color: var(--rouge);
+  font-weight: bold;
+}
 
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
