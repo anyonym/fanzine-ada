@@ -238,7 +238,13 @@ a:hover { color: var(--rouge); }
 
 
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
-
+blockquote::after {
+  display: block;
+  content: "— " attr(data-auteure);
+  font-size: 0.75em;
+  margin-top: 1rem;
+  color: var(--gris);
+} 
 
 
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
