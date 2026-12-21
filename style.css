@@ -289,6 +289,12 @@ blockquote::after {
 }
 
 
-
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
 
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--rouge);
+}
