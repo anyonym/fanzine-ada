@@ -248,7 +248,23 @@ blockquote::after {
 
 
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
+.encadre::before {
+  content: attr(data-label);
+  background-color: var(--violet);
+  color: var(--blanc);
+  font-weight: bold;
+  position: absolute;
+  top: -15px;
+  left: -4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
 
+.encadre.attention::before {
+  content: attr(data-label);
+  background-color: var(--rouge);
+}
 
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
